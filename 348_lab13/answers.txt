@@ -1,0 +1,22 @@
+Lab 13: Debugging and Testing - Answers
+
+1. Is there a fault in the program?
+Yes. The loop starts at index 1 instead of 0, so the first lecture’s attendance is never counted. This is a fault in the implementation.
+
+2. Test case that does NOT execute the fault:
+Impossible. The loop always starts at index 1, so the faulty statement is always executed.
+
+3. Test case that executes the fault but does NOT cause an error state:
+Attendance: [1,0,0,1,1,1,1,1,1,1]
+Expected output (correct function): false
+Actual output (buggy function): false
+
+4. Test case that causes an error state but NOT a failure:
+Attendance: [0,0,0,0,1,1,1,1,1,1]
+Expected output: true
+Actual output: true
+
+5. Test case that results in failure:
+Attendance: [0,1,0,0,1,1,1,1,1,1]
+Expected output: true
+Actual output: false
